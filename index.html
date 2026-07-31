@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#2856a3">
+  <meta name="description" content="Nexora Academy is a fictional premium coaching and online learning website concept by AJAYNXT with course discovery, batches, scholarship test, demo class, fee calculator, centres and student dashboard.">
+  <meta name="keywords" content="coaching institute website, online course website, education website demo, JEE NEET coaching website, LMS website, AJAYNXT">
+  <meta name="author" content="Ajay Saini">
+  <meta name="creator" content="AJAYNXT">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://academy.ajaynxt.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nexora Academy | AJAYNXT Education Demo">
+  <meta property="og:description" content="An original fictional coaching institute and online-learning website concept designed by AJAYNXT.">
+  <meta property="og:url" content="https://academy.ajaynxt.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=88">
+  <meta property="og:site_name" content="AJAYNXT Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title>Nexora Academy | Coaching Website Demo by AJAYNXT</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "@id":"https://ajaynxt.com/#organization",
+        "name":"AJAYNXT",
+        "url":"https://ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "email":"ajayx3neha@gmail.com",
+        "sameAs":["https://www.instagram.com/ajay_nxt_/"]
+      },
+      {
+        "@type":"Person",
+        "@id":"https://ajaynxt.com/#ajay-saini",
+        "name":"Ajay Saini",
+        "jobTitle":"Website Designer and Developer",
+        "url":"https://ajaynxt.com/",
+        "worksFor":{"@id":"https://ajaynxt.com/#organization"}
+      },
+      {
+        "@type":"WebSite",
+        "@id":"https://academy.ajaynxt.com/#website",
+        "url":"https://academy.ajaynxt.com/",
+        "name":"Nexora Academy Demo",
+        "creator":{"@id":"https://ajaynxt.com/#ajay-saini"},
+        "publisher":{"@id":"https://ajaynxt.com/#organization"}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="demo-strip">
+    <span>FICTIONAL COACHING & ONLINE-LEARNING DEMO</span>
+    <i></i>
+    <strong>ALL COURSES, FACULTY, FEES, RANKS & RESULTS ARE DEMO CONTENT</strong>
+    <a href="https://ajaynxt.com/" target="_blank" rel="noopener">AJAYNXT.COM</a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Nexora Academy home">
+      <img src="assets/logo-mark.svg" alt="" width="48" height="48">
+      <span><strong>NEXORA ACADEMY</strong><small>LEARN · PRACTISE · PROGRESS</small></span>
+    </a>
+
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><b>Menu</b>
+    </button>
+
+    <nav id="mainNav">
+      <a href="#courses">Courses</a>
+      <a href="#scholarship">Scholarship Test</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#tests">Test Series</a>
+      <a href="#centres">Centres</a>
+      <a href="#dashboard">Student Portal</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="outline-action" type="button" data-open-counselling>Free Counselling</button>
+      <button class="accent-action" type="button" data-open-demo>Book Demo Class</button>
+    </div>
+  </header>
+
+  <aside class="customizer">
+    <button class="customizer-toggle" id="customizerToggle" type="button" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M6 14v6"/></svg>
+      Customize
+    </button>
+    <div class="customizer-panel">
+      <div class="customizer-head">
+        <div><small>AJAYNXT STYLE LAB</small><h2>Tune the classroom.</h2></div>
+        <button id="customizerClose" type="button">×</button>
+      </div>
+
+      <section>
+        <div class="control-title"><h3>Colour Theme</h3><span id="colourStatus">Auto · 3 sec</span></div>
+        <div class="swatches" id="themeSwatches"></div>
+        <label>Custom colour
+          <div class="colour-row">
+            <input id="customColour" type="color" value="#2856a3">
+            <input id="customHex" type="text" value="#2856A3" maxlength="7">
+          </div>
+        </label>
+        <button class="lock-button" id="lockColour" type="button"><span>Lock Colour</span><b>Unlocked</b></button>
+      </section>
+
+      <section>
+        <div class="control-title"><h3>Heading Font</h3><span id="fontStatus">Auto · 3 sec</span></div>
+        <label>Manual font
+          <select id="fontSelect">
+            <option value="Manrope">Manrope</option>
+            <option value="Playfair Display">Playfair Display</option>
+            <option value="Cormorant Garamond">Cormorant Garamond</option>
+            <option value="Bodoni Moda">Bodoni Moda</option>
+            <option value="DM Serif Display">DM Serif Display</option>
+            <option value="Prata">Prata</option>
+          </select>
+        </label>
+        <button class="lock-button" id="lockFont" type="button"><span>Lock Font</span><b>Unlocked</b></button>
+      </section>
+
+      <section>
+        <div class="control-title"><h3>Appearance</h3><span id="modeStatus">Light</span></div>
+        <div class="mode-grid">
+          <button class="active" type="button" data-mode-value="light">Light</button>
+          <button type="button" data-mode-value="dark">Dark</button>
+          <button type="button" data-mode-value="system">System</button>
+        </div>
+      </section>
+
+      <button class="master-lock" id="lockBoth" type="button">Lock Both</button>
+      <button class="reset-button" id="resetCustomizer" type="button">Reset Auto Mode</button>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-media"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-copy">
+        <p class="eyebrow light">LIVE CLASSES · CLASSROOM BATCHES · TEST SERIES · MENTORSHIP</p>
+        <h1>Learn with a plan.<br>Progress with proof.</h1>
+        <p>Discover fictional programmes for competitive exams, school foundations and career skills through one clear admission journey.</p>
+        <div class="hero-actions">
+          <button class="button button-accent" type="button" data-open-demo>Book Free Demo Class</button>
+          <a class="button button-outline" href="#courses">Explore Courses</a>
+        </div>
+      </div>
+
+      <form class="course-search" id="heroCourseSearch">
+        <label>Goal
+          <select id="heroGoal">
+            <option value="All">All Goals</option>
+            <option value="JEE">JEE</option>
+            <option value="NEET">NEET</option>
+            <option value="Foundation">Foundation</option>
+            <option value="Government">Government Exams</option>
+            <option value="Skills">Career Skills</option>
+          </select>
+        </label>
+        <label>Learning mode
+          <select id="heroMode">
+            <option value="All">Online + Classroom</option>
+            <option value="Online">Online</option>
+            <option value="Classroom">Classroom</option>
+            <option value="Hybrid">Hybrid</option>
+          </select>
+        </label>
+        <label>Class / Level
+          <select id="heroLevel">
+            <option value="All">Any Level</option>
+            <option value="8-10">Class 8–10</option>
+            <option value="11-12">Class 11–12</option>
+            <option value="Dropper">Dropper</option>
+            <option value="Graduate">Graduate</option>
+          </select>
+        </label>
+        <button type="submit">Find Course</button>
+      </form>
+
+      <div class="hero-stats">
+        <article><strong>24</strong><span>Demo batches</span></article>
+        <article><strong>6</strong><span>Learning goals</span></article>
+        <article><strong>3</strong><span>Study modes</span></article>
+      </div>
+    </section>
+
+    <section class="quick-actions">
+      <button type="button" data-open-demo>
+        <svg viewBox="0 0 32 32"><path d="M5 8h22v16H5zM12 12l9 4-9 4Z"/></svg>
+        <span><small>EXPERIENCE THE CLASS</small><strong>Book Demo Class</strong></span>
+      </button>
+      <a href="#scholarship">
+        <svg viewBox="0 0 32 32"><circle cx="16" cy="14" r="8"/><path d="m11 21-2 7 7-3 7 3-2-7"/></svg>
+        <span><small>ADMISSION SUPPORT</small><strong>Scholarship Test</strong></span>
+      </a>
+      <a href="#tests">
+        <svg viewBox="0 0 32 32"><path d="M8 5h16v22H8zM12 11h8M12 16h3M18 16h2M12 21h8"/></svg>
+        <span><small>PRACTISE & ANALYSE</small><strong>Test Series</strong></span>
+      </a>
+      <button type="button" data-open-counselling>
+        <svg viewBox="0 0 32 32"><circle cx="12" cy="10" r="5"/><path d="M4 27c1-7 4-11 8-11s7 4 8 11M21 9h7M21 14h5"/></svg>
+        <span><small>CHOOSE THE RIGHT PATH</small><strong>Free Counselling</strong></span>
+      </button>
+    </section>
+
+    <section class="intro section">
+      <div class="section-index reveal"><span>01</span><p>THE LEARNING SYSTEM</p></div>
+      <div class="intro-heading reveal"><h2>Course discovery<br>without admission confusion.</h2></div>
+      <div class="intro-copy reveal">
+        <p>Nexora Academy is an original fictional coaching and LMS brand created for the AJAYNXT portfolio. It combines courses, batches, demo classes, scholarship tests, faculty, test series and centres in one reusable education website.</p>
+        <p>The same structure can be adapted for coaching institutes, computer centres, colleges, skill academies and edtech products.</p>
+        <a class="text-link" href="#courses">Browse fictional courses <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="courses section" id="courses">
+      <header class="section-heading reveal">
+        <div><p class="eyebrow">COURSES & BATCHES</p><h2>Choose by goal,<br>level and learning mode.</h2></div>
+        <p>Strong course pages make schedule, duration, faculty, features and pricing easy to compare before counselling.</p>
+      </header>
+
+      <div class="course-toolbar reveal">
+        <label>Search course<input id="courseSearch" type="search" placeholder="JEE, NEET, foundation, coding..."></label>
+        <div class="course-filters">
+          <button class="active" type="button" data-course-filter="All">All</button>
+          <button type="button" data-course-filter="JEE">JEE</button>
+          <button type="button" data-course-filter="NEET">NEET</button>
+          <button type="button" data-course-filter="Foundation">Foundation</button>
+          <button type="button" data-course-filter="Government">Government</button>
+          <button type="button" data-course-filter="Skills">Skills</button>
+        </div>
+        <label>Mode
+          <select id="courseMode"><option value="All">All Modes</option><option>Online</option><option>Classroom</option><option>Hybrid</option></select>
+        </label>
+      </div>
+
+      <div class="course-grid" id="courseGrid">
+        <article class="course-card reveal" data-goal="JEE" data-mode="Hybrid" data-level="11-12" data-keywords="jee prime class 11 12 hybrid physics chemistry maths">
+          <div class="course-image"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=88" alt="Students learning in a modern classroom" loading="lazy"><span>HYBRID</span></div>
+          <div class="course-copy">
+            <small>JEE · CLASS 11–12</small><h3>JEE Prime 2027</h3><p>Live instruction, classroom mentoring, modules and national mock-test concept.</p>
+            <dl><div><dt>Duration</dt><dd>18 months*</dd></div><div><dt>Classes</dt><dd>5 days/week*</dd></div><div><dt>Tests</dt><dd>32*</dd></div></dl>
+            <div class="course-price"><strong>₹84,000*<span>Fictional fee</span></strong><button type="button" data-course="JEE Prime 2027" data-goal="JEE" data-mode-name="Hybrid" data-fee="84000">View Course</button></div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-goal="NEET" data-mode="Online" data-level="Dropper" data-keywords="neet dropper online biology physics chemistry medical">
+          <div class="course-image"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=88" alt="Online learning session for competitive exams" loading="lazy"><span>ONLINE</span></div>
+          <div class="course-copy">
+            <small>NEET · DROPPER</small><h3>NEET Rise 2027</h3><p>Live classes, recorded revision, doubt rooms and mock-test journey.</p>
+            <dl><div><dt>Duration</dt><dd>12 months*</dd></div><div><dt>Classes</dt><dd>6 days/week*</dd></div><div><dt>Tests</dt><dd>40*</dd></div></dl>
+            <div class="course-price"><strong>₹42,000*<span>Fictional fee</span></strong><button type="button" data-course="NEET Rise 2027" data-goal="NEET" data-mode-name="Online" data-fee="42000">View Course</button></div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-goal="Foundation" data-mode="Classroom" data-level="8-10" data-keywords="foundation class 8 9 10 maths science olympiad classroom">
+          <div class="course-image"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=88" alt="School students studying science in class" loading="lazy"><span>CLASSROOM</span></div>
+          <div class="course-copy">
+            <small>FOUNDATION · CLASS 8–10</small><h3>Future Edge</h3><p>School support, Olympiad exposure and competitive-thinking foundation.</p>
+            <dl><div><dt>Duration</dt><dd>10 months*</dd></div><div><dt>Classes</dt><dd>4 days/week*</dd></div><div><dt>Tests</dt><dd>20*</dd></div></dl>
+            <div class="course-price"><strong>₹36,000*<span>Fictional fee</span></strong><button type="button" data-course="Future Edge" data-goal="Foundation" data-mode-name="Classroom" data-fee="36000">View Course</button></div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-goal="Government" data-mode="Online" data-level="Graduate" data-keywords="ssc banking government exams graduate online reasoning maths english">
+          <div class="course-image"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=88" alt="Graduate student preparing for an examination" loading="lazy"><span>ONLINE</span></div>
+          <div class="course-copy">
+            <small>SSC & BANKING · GRADUATE</small><h3>Govt Exam Pro</h3><p>Quant, reasoning, English, current affairs and mock-test support.</p>
+            <dl><div><dt>Duration</dt><dd>8 months*</dd></div><div><dt>Classes</dt><dd>5 days/week*</dd></div><div><dt>Tests</dt><dd>60*</dd></div></dl>
+            <div class="course-price"><strong>₹18,000*<span>Fictional fee</span></strong><button type="button" data-course="Govt Exam Pro" data-goal="Government" data-mode-name="Online" data-fee="18000">View Course</button></div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-goal="Skills" data-mode="Hybrid" data-level="Graduate" data-keywords="ai python data analytics career skills hybrid graduate">
+          <div class="course-image"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=88" alt="Learners working on laptops in a technology course" loading="lazy"><span>HYBRID</span></div>
+          <div class="course-copy">
+            <small>CAREER SKILLS · BEGINNER</small><h3>AI & Data Launchpad</h3><p>Python, analytics, AI foundations, projects and interview preparation.</p>
+            <dl><div><dt>Duration</dt><dd>24 weeks*</dd></div><div><dt>Projects</dt><dd>6*</dd></div><div><dt>Mentoring</dt><dd>Weekly*</dd></div></dl>
+            <div class="course-price"><strong>₹32,000*<span>Fictional fee</span></strong><button type="button" data-course="AI & Data Launchpad" data-goal="Skills" data-mode-name="Hybrid" data-fee="32000">View Course</button></div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-goal="Skills" data-mode="Classroom" data-level="Graduate" data-keywords="spoken english communication interview classroom skills">
+          <div class="course-image"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=88" alt="Communication-skills workshop" loading="lazy"><span>CLASSROOM</span></div>
+          <div class="course-copy">
+            <small>COMMUNICATION · BEGINNER</small><h3>Speak & Present</h3><p>Spoken English, confidence, interviews and professional presentation.</p>
+            <dl><div><dt>Duration</dt><dd>12 weeks*</dd></div><div><dt>Sessions</dt><dd>36*</dd></div><div><dt>Practice</dt><dd>Daily*</dd></div></dl>
+            <div class="course-price"><strong>₹12,000*<span>Fictional fee</span></strong><button type="button" data-course="Speak & Present" data-goal="Skills" data-mode-name="Classroom" data-fee="12000">View Course</button></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="courseEmpty" hidden><h3>No fictional course found</h3><p>Try another goal, mode or search term.</p></div>
+    </section>
+
+    <section class="scholarship" id="scholarship">
+      <div class="scholarship-copy reveal">
+        <p class="eyebrow light">NEXORA SCHOLARSHIP TEST · DEMO</p>
+        <h2>Test readiness.<br>Explore fee support.</h2>
+        <p>A real scholarship flow can manage eligibility, exam slots, admit cards, results and verified scholarship rules.</p>
+        <div class="scholarship-stats">
+          <article><strong>90 min*</strong><span>Demo test duration</span></article>
+          <article><strong>60 Q*</strong><span>Illustrative questions</span></article>
+          <article><strong>Up to 75%*</strong><span>Fictional scholarship</span></article>
+        </div>
+        <button class="button button-light" type="button" data-open-scholarship>Register for Demo Test</button>
+      </div>
+      <div class="scholarship-image reveal">
+        <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=1600&q=88" alt="Student taking an online scholarship test" loading="lazy">
+      </div>
+    </section>
+
+    <section class="faculty section" id="faculty">
+      <header class="section-heading reveal">
+        <div><p class="eyebrow">DEMO FACULTY</p><h2>Show expertise<br>with verified profiles.</h2></div>
+        <p>Every faculty name, qualification and experience below is fictional. Real profiles must be verified before publishing.</p>
+      </header>
+      <div class="faculty-grid">
+        <article class="reveal"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=86" alt="Fictional faculty profile" loading="lazy"><div><small>PHYSICS · FICTIONAL</small><h3>Arjun Mehra</h3><p>Concept teaching and problem-solving</p><button type="button" data-faculty="Arjun Mehra · Physics">View Profile</button></div></article>
+        <article class="reveal"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=86" alt="Fictional faculty profile" loading="lazy"><div><small>BIOLOGY · FICTIONAL</small><h3>Ritika Sen</h3><p>Visual learning and revision systems</p><button type="button" data-faculty="Ritika Sen · Biology">View Profile</button></div></article>
+        <article class="reveal"><img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=800&q=86" alt="Fictional faculty profile" loading="lazy"><div><small>MATHEMATICS · FICTIONAL</small><h3>Dev Kapoor</h3><p>Advanced problem strategy</p><button type="button" data-faculty="Dev Kapoor · Mathematics">View Profile</button></div></article>
+        <article class="reveal"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=86" alt="Fictional faculty profile" loading="lazy"><div><small>ENGLISH · FICTIONAL</small><h3>Naina Roy</h3><p>Language and communication</p><button type="button" data-faculty="Naina Roy · English">View Profile</button></div></article>
+      </div>
+    </section>
+
+    <section class="tests section" id="tests">
+      <header class="section-heading reveal">
+        <div><p class="eyebrow">TEST SERIES & ANALYTICS</p><h2>Practise, review,<br>adjust the next week.</h2></div>
+        <p>Tests become more useful when students can review chapters, accuracy, speed and improvement areas.</p>
+      </header>
+
+      <div class="test-layout">
+        <div class="test-list reveal">
+          <article><span>01</span><div><small>JEE MAIN · DEMO</small><h3>National Mock Series</h3><p>20 full-length tests and chapter analytics concept.</p></div><button type="button" data-test="JEE National Mock Series">Explore</button></article>
+          <article><span>02</span><div><small>NEET · DEMO</small><h3>Biology Booster Tests</h3><p>Unit tests, revision tests and accuracy dashboard.</p></div><button type="button" data-test="NEET Biology Booster">Explore</button></article>
+          <article><span>03</span><div><small>SSC & BANKING · DEMO</small><h3>Speed Practice Series</h3><p>Timed sectional tests and percentile comparison.</p></div><button type="button" data-test="Government Exam Speed Series">Explore</button></article>
+        </div>
+
+        <div class="analytics-card reveal">
+          <small>DEMO PERFORMANCE SNAPSHOT</small>
+          <h3>Weekly learning pulse</h3>
+          <div class="analytics-score"><strong>78%</strong><span>Illustrative accuracy</span></div>
+          <div class="bar-list">
+            <article><span>Physics</span><i><b style="width:74%"></b></i><strong>74%</strong></article>
+            <article><span>Chemistry</span><i><b style="width:82%"></b></i><strong>82%</strong></article>
+            <article><span>Mathematics</span><i><b style="width:69%"></b></i><strong>69%</strong></article>
+          </div>
+          <p>No real learner data is stored.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="fee section" id="fee">
+      <header class="section-heading reveal">
+        <div><p class="eyebrow">FEE PLANNER</p><h2>Explain fees<br>before the callback.</h2></div>
+        <p>This calculator is illustrative. Real fees, taxes, instalments, scholarships and refund policies must be verified.</p>
+      </header>
+
+      <div class="fee-layout">
+        <form class="fee-form reveal" id="feeForm">
+          <label>Course<select id="feeCourse"><option value="84000">JEE Prime 2027</option><option value="42000">NEET Rise 2027</option><option value="36000">Future Edge</option><option value="18000">Govt Exam Pro</option><option value="32000">AI & Data Launchpad</option><option value="12000">Speak & Present</option></select></label>
+          <label>Learning mode<select id="feeMode"><option value="0">Standard Mode</option><option value="8000">Premium Mentoring*</option><option value="15000">Classroom Plus*</option></select></label>
+          <label>Scholarship demo<select id="feeScholarship"><option value="0">No scholarship</option><option value="10">10% demo scholarship</option><option value="25">25% demo scholarship</option><option value="50">50% demo scholarship</option></select></label>
+          <label>Payment plan<select id="feePlan"><option value="1">Single payment</option><option value="2">2 instalments</option><option value="4">4 instalments</option></select></label>
+          <button class="button button-accent" type="submit">Update Fee Estimate</button>
+        </form>
+
+        <div class="fee-result reveal">
+          <small>ILLUSTRATIVE PAYABLE FEE</small>
+          <strong id="feeTotal">₹84,000*</strong>
+          <div class="fee-summary">
+            <article><span>Course fee</span><b id="feeBase">₹84,000*</b></article>
+            <article><span>Mode add-on</span><b id="feeAddon">₹0</b></article>
+            <article><span>Scholarship</span><b id="feeDiscount">₹0</b></article>
+            <article><span>Per instalment</span><b id="feeInstallment">₹84,000*</b></article>
+          </div>
+          <p>No admission or scholarship is granted by this calculator.</p>
+          <button class="button button-dark" type="button" data-open-counselling>Discuss Admission Flow</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard" id="dashboard">
+      <div class="dashboard-copy reveal">
+        <p class="eyebrow light">STUDENT DASHBOARD · CONCEPT</p>
+        <h2>One place for<br>the learning week.</h2>
+        <p>A real LMS can connect live classes, recorded lessons, assignments, notes, tests, doubt support and parent progress.</p>
+        <div class="dashboard-tabs">
+          <button class="active" type="button" data-dashboard="Today">Today</button>
+          <button type="button" data-dashboard="Courses">Courses</button>
+          <button type="button" data-dashboard="Tests">Tests</button>
+          <button type="button" data-dashboard="Progress">Progress</button>
+        </div>
+        <button class="button button-light" type="button" data-dashboard-enquiry>Discuss LMS Development</button>
+      </div>
+
+      <div class="dashboard-ui reveal">
+        <div class="dash-top"><img src="assets/logo-mark.svg" alt=""><div><small>STUDENT PORTAL · DEMO</small><strong id="dashTitle">Today’s Learning Plan</strong></div></div>
+        <div class="dash-content" id="dashContent">
+          <article><span>10:00 AM</span><strong>Physics · Electrostatics</strong><b>Live</b></article>
+          <article><span>12:30 PM</span><strong>Chemistry · Practice Set</strong><b>Due</b></article>
+          <article><span>05:00 PM</span><strong>Mathematics · Doubt Room</strong><b>Join</b></article>
+        </div>
+        <div class="dash-progress"><span>Weekly target</span><i><b></b></i><strong>72%</strong></div>
+      </div>
+    </section>
+
+    <section class="centres section" id="centres">
+      <header class="section-heading reveal">
+        <div><p class="eyebrow">LEARNING CENTRES · DEMO</p><h2>Find the classroom<br>closer to home.</h2></div>
+        <p>Real centre pages can show courses, timings, maps, faculty, facilities and admission contacts.</p>
+      </header>
+
+      <div class="centre-layout">
+        <div class="centre-map reveal">
+          <div class="map-grid"></div>
+          <span class="map-pin pin-one"><img src="assets/logo-mark-light.svg" alt=""></span>
+          <span class="map-pin pin-two"><img src="assets/logo-mark-light.svg" alt=""></span>
+          <span class="map-pin pin-three"><img src="assets/logo-mark-light.svg" alt=""></span>
+          <small>FICTIONAL CENTRE MAP</small>
+        </div>
+
+        <div class="centre-list reveal">
+          <label>Search demo centre<input id="centreSearch" type="search" placeholder="City or course"></label>
+          <article data-centre="jaipur jee neet foundation classroom"><div><small>FLAGSHIP CAMPUS</small><h3>Nexora Jaipur</h3><p>JEE · NEET · Foundation</p></div><button type="button" data-centre-enquiry="Nexora Jaipur">Enquire</button></article>
+          <article data-centre="gurugram skills government hybrid"><div><small>HYBRID LEARNING HUB</small><h3>Nexora Gurugram</h3><p>Career Skills · Govt Exams</p></div><button type="button" data-centre-enquiry="Nexora Gurugram">Enquire</button></article>
+          <article data-centre="shimla foundation spoken english classroom"><div><small>CITY LEARNING CENTRE</small><h3>Nexora Shimla</h3><p>Foundation · Communication</p></div><button type="button" data-centre-enquiry="Nexora Shimla">Enquire</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="results section">
+      <header class="section-heading reveal">
+        <div><p class="eyebrow">FICTIONAL RESULTS</p><h2>Celebrate progress<br>without fake proof.</h2></div>
+        <p>All ranks and testimonials below are clearly labelled UI samples. A real institute must publish only verified results with consent.</p>
+      </header>
+      <div class="result-grid">
+        <article class="reveal"><strong>AIR 148*</strong><h3>JEE Main Demo Result</h3><p>Fictional result card · Not a real student or rank</p></article>
+        <article class="reveal"><strong>672/720*</strong><h3>NEET Demo Score</h3><p>Fictional result card · Not a real student or score</p></article>
+        <article class="reveal"><strong>92%*</strong><h3>Foundation Demo Growth</h3><p>Illustrative progress metric · Not real evidence</p></article>
+      </div>
+    </section>
+
+    <section class="faq section">
+      <header class="faq-heading reveal"><p class="eyebrow">FREQUENT QUESTIONS</p><h2>Clear answers<br>before admission.</h2></header>
+      <div class="faq-list reveal">
+        <article><button type="button" aria-expanded="false"><span>Are these courses and faculty real?</span><b>+</b></button><div><p>No. Nexora Academy, every course, fee, batch, result, faculty profile and centre is fictional portfolio content.</p></div></article>
+        <article><button type="button" aria-expanded="false"><span>Can this connect to live classes and recorded videos?</span><b>+</b></button><div><p>Yes. A client version can connect approved video, LMS, attendance, test and content systems.</p></div></article>
+        <article><button type="button" aria-expanded="false"><span>Can it manage admissions and fees?</span><b>+</b></button><div><p>Yes. Enquiries, admissions, payments, receipts and student records can be connected to a suitable secure backend.</p></div></article>
+        <article><button type="button" aria-expanded="false"><span>Can Nexora be converted for my institute?</span><b>+</b></button><div><p>Yes. AJAYNXT can replace the fictional identity with approved courses, faculty, fees, centres and LMS workflows.</p></div></article>
+      </div>
+    </section>
+
+    <section class="website-price section">
+      <div class="price-intro reveal">
+        <p class="eyebrow">DESIGNED BY AJAYNXT</p>
+        <h2>Need an education website<br>that drives admissions?</h2>
+        <p>Get a custom coaching, college or LMS website with courses, batches, demo classes, scholarship tests, faculty, test series, fees, centres, student portal and admin-managed content.</p>
+        <div class="contact-grid">
+          <a href="tel:+919929562585"><small>CALL / WHATSAPP</small><strong>+91 99295 62585</strong></a>
+          <a href="mailto:ajayx3neha@gmail.com"><small>EMAIL</small><strong>ajayx3neha@gmail.com</strong></a>
+          <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><strong>@ajay_nxt_</strong></a>
+          <a href="https://ajaynxt.com/" target="_blank" rel="noopener"><small>PORTFOLIO</small><strong>AJAYNXT.COM</strong></a>
+        </div>
+      </div>
+
+      <form class="price-form reveal" id="priceForm" novalidate>
+        <div class="form-heading"><small>EDUCATION WEBSITE PROJECT</small><h3>Ask website price</h3><p>Your details will open in WhatsApp.</p></div>
+        <label>Full name<input name="name" autocomplete="name" required><span class="field-error"></span></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" autocomplete="tel" required><span class="field-error"></span></label>
+        <label>Institute / Academy<input name="business" autocomplete="organization"></label>
+        <label>Website requirement
+          <select name="type"><option>Coaching Institute Website</option><option>Online Course Website</option><option>School / College Website</option><option>Skill Centre Website</option><option>Education Website + LMS</option><option>Custom Requirement</option></select>
+        </label>
+        <label class="full">Project details<textarea name="message" rows="5" placeholder="Courses, admission, payments, LMS, test series, student portal or other requirements"></textarea></label>
+        <button class="button button-accent full" type="submit">Ask Price on WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><img src="assets/logo-mark-light.svg" alt="" width="58" height="58"><strong>NEXORA ACADEMY</strong><small>FICTIONAL EDUCATION WEBSITE CONCEPT</small></div>
+    <nav class="footer-nav"><strong>EXPLORE</strong><a href="#courses">Courses</a><a href="#scholarship">Scholarship Test</a><a href="#faculty">Faculty</a><a href="#tests">Test Series</a><a href="#dashboard">Student Portal</a></nav>
+    <div class="footer-contact"><strong>AJAYNXT</strong><a href="https://ajaynxt.com/" target="_blank" rel="noopener">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a><a href="mailto:ajayx3neha@gmail.com">ajayx3neha@gmail.com</a><a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="noopener">@ajay_nxt_</a></div>
+    <p class="footer-note">This is an AJAYNXT portfolio demo, not the official website of a real coaching institute. Brand, courses, faculty, fees, scholarships, tests, centres, ranks, scores and student data are fictional. No admission, scholarship or educational result is guaranteed.</p>
+  </footer>
+
+  <div class="mobile-actions">
+    <a href="tel:+919929562585">Call</a>
+    <a href="https://wa.me/919929562585?text=Hello%20Ajay%2C%20I%20want%20an%20education%20website." target="_blank" rel="noopener">WhatsApp</a>
+    <button type="button" data-open-counselling>Counselling</button>
+    <button type="button" data-open-demo>Demo Class</button>
+  </div>
+
+  <dialog class="demo-modal" id="demoModal">
+    <button class="modal-close" id="demoClose" type="button">×</button>
+    <div class="modal-visual">
+      <img src="assets/logo-mark-light.svg" alt="">
+      <small>NEXORA ACADEMY · DEMO</small>
+      <h2>See how<br>the class works.</h2>
+      <p>This fictional form sends a website enquiry to AJAYNXT.</p>
+    </div>
+    <form class="modal-form" id="demoForm" novalidate>
+      <div class="form-heading"><small>FREE DEMO CLASS · CONCEPT</small><h3>Book a demo class</h3></div>
+      <label>Student name<input name="name" required><span class="field-error"></span></label>
+      <label>Phone / WhatsApp<input name="phone" inputmode="tel" required><span class="field-error"></span></label>
+      <label>Goal<select name="goal" id="demoGoal"><option>JEE</option><option>NEET</option><option>Foundation</option><option>Government Exams</option><option>Career Skills</option></select></label>
+      <label>Mode<select name="mode"><option>Online Demo</option><option>Classroom Demo</option><option>Need Counselling First</option></select></label>
+      <label>Preferred date<input name="date" type="date" required><span class="field-error"></span></label>
+      <label>City<input name="city" placeholder="Jaipur"></label>
+      <button class="button button-accent full" type="submit">Send Demo Enquiry</button>
+    </form>
+  </dialog>
+
+  <dialog class="course-modal" id="courseModal">
+    <button class="modal-close light-close" id="courseClose" type="button">×</button>
+    <div class="course-modal-copy">
+      <img src="assets/logo-mark.svg" alt="" width="72" height="72">
+      <p class="eyebrow">COURSE DETAIL · FICTIONAL</p>
+      <h2 id="courseModalTitle">Course</h2>
+      <div class="course-meta"><span id="courseModalGoal"></span><span id="courseModalMode"></span><span id="courseModalFee"></span></div>
+      <p>Use this area for verified syllabus, schedule, faculty, class mode, study material, tests, refund policy and admission rules.</p>
+      <div class="modal-actions"><button class="button button-accent" id="courseDemo" type="button">Book Demo Class</button><button class="button button-dark" id="courseCounselling" type="button">Ask Counsellor</button></div>
+    </div>
+  </dialog>
+
+  <dialog class="simple-modal" id="simpleModal">
+    <button class="modal-close light-close" id="simpleClose" type="button">×</button>
+    <div class="simple-copy">
+      <img src="assets/logo-mark.svg" alt="" width="72" height="72">
+      <p class="eyebrow" id="simpleEyebrow">NEXORA · DEMO</p>
+      <h2 id="simpleTitle">Education website feature.</h2>
+      <p id="simpleText">This concept opens a prepared WhatsApp message.</p>
+      <a class="button button-accent" id="simpleLink" href="#" target="_blank" rel="noopener">Continue on WhatsApp</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

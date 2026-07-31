@@ -1,0 +1,9 @@
+{
+  "name": "Nexora Academy Demo by AJAYNXT",
+  "short_name": "Nexora",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F1F5FB",
+  "theme_color": "#2856A3",
+  "icons": []
+}
